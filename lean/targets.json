@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-072301-3BE6-kauffman-et-al-maximal-clique-over-half",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite connected rack $(Q,*)$ with $|Q|>1$ and an inclusion-maximal $R$-clique $C\\subseteq Q$ satisfying $|C|>|Q|/2$?",
+          "title": "Kauffman–Mukherjee–Vojtěchovský Problem 5.25 on maximal R-cliques larger than half the rack",
+          "value": "This threshold measures how large an inclusion-maximal family of labels with commuting right translations can be in a nontrivial connected rack. The two-element permutation rack attains full density."
+        },
+        "zh": {
+          "statement": "是否存在有限连通 rack $(Q,*)$，满足 $|Q|>1$，并且含有按包含关系极大的 $R$-团 $C\\subseteq Q$，使得 $|C|>|Q|/2$？",
+          "title": "Kauffman–Mukherjee–Vojtěchovský 问题 5.25 中极大 R-团超过 rack 一半的存在性",
+          "value": "这一阈值衡量在非平凡连通 rack 中，右平移两两交换的极大子集能占多大比例。二元置换 rack 的整个底集就是这样的极大子集。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Louis H. Kauffman",
+          "Sujoy Mukherjee",
+          "Petr Vojtěchovský"
+        ],
+        "locator": "arXiv:2504.09368v1, §5.5, printed p. 21, Problem 5.25, parenthetical strict one-half threshold. Rack axioms are on p. 13, connectedness and R-clique definitions on pp. 17–18, and inclusion maximality in Proposition 5.15 on p. 19.",
+        "path": "README.md",
+        "prior_credit": "Example 5.4 and Lemma 5.8 of the same preprint supply the affirmative answer. On Q = Z/2Z the operation x*y = x+1 makes every right translation the same transposition. It acts transitively, and the entire carrier is an inclusion-maximal R-clique of size 2. Problem 5.25 poses the question separately on p. 21.",
+        "revision": "b115cb89e682ea34a6bcc62afe4f0a8cea38ec09",
+        "sha256": "7a9cd3c6dab0b3391397fbb521767be4d4c2aa9543e79ba1fb23ce94ade3e137"
+      },
+      "state": "preparing",
+      "target_digest": "b6c780147fd7d7fca78a6d10d1a4b4948a4bcd3643b7fcb307f9a262c29053a6"
+    }
+  }
 }

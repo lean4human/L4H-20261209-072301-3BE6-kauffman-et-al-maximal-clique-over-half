@@ -24,6 +24,30 @@
           "value": "这一阈值衡量在非平凡连通 rack 中，右平移两两交换的极大子集能占多大比例。二元置换 rack 的整个底集就是这样的极大子集。"
         }
       },
+      "review": {
+        "boundary_cases": "Orders zero and one and density exactly one half are excluded. Equal right translations and the full carrier as a clique are permitted.",
+        "correspondence": {
+          "conclusion": "The target positively asserts there exist such a rack and clique satisfying the strict inequality n < 2 * C.card.",
+          "correspondence": "A bijection with Fin n transports the operation, conjugates the right multiplication group, preserves inclusion and finset cardinality, and thus preserves every conjunct. Multiplying by two preserves strict comparison.",
+          "definitions": "The right multiplication maps are permutations satisfying right self-distributivity. Their generated subgroup acts transitively. R-cliques are subsets with pairwise commuting right translations and maximality is by inclusion.",
+          "hypotheses": "The carrier is finite with order greater than one, the operation is a connected rack, and the selected subset is an inclusion-maximal R-clique.",
+          "reviewer": "site-review-JM-WnFqnznvFeVYzaC_kJcojfiMyjv9BON-ksBJg1TE",
+          "scope": "This entry covers the parenthetical one-half threshold. The one-third main question has its own entry and shares the two-element witness. Example 5.4 and Lemma 5.8 provide the written basis.",
+          "source_statement": "Problem 5.25 of arXiv:2504.09368v1 on printed p. 21 asks in parentheses whether a maximal R-clique in a finite connected rack of order greater than one can contain more than half the carrier."
+        },
+        "dependencies": "The fixed target and the direct proof use Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Fin n represents every finite rack carrier by relabelling, and Finset (Fin n) represents every subset of the carrier.",
+        "evidence": {
+          "audit_sha256": "33a7e6ea7f7c1af0ef1c6cdfdb946f639969235238e3c2ea1048d4f5be4a938d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0cbd24c39c361dd2c1ccfd0d828f3625d30bca36d840362189135c32eeb86019"
+        },
+        "nonvacuity": "The two-element permutational rack with the transposition as common right translation is connected. Its whole carrier is maximal and satisfies 2 < 4.",
+        "preparer": "site-publication-b115cb89e682ea34a6bcc62afe4f0a8cea38ec09",
+        "reviewer": "site-review-JM-WnFqnznvFeVYzaC_kJcojfiMyjv9BON-ksBJg1TE",
+        "source_sha256": "7a9cd3c6dab0b3391397fbb521767be4d4c2aa9543e79ba1fb23ce94ade3e137",
+        "target_digest": "b6c780147fd7d7fca78a6d10d1a4b4948a4bcd3643b7fcb307f9a262c29053a6"
+      },
       "source": {
         "authors": [
           "Louis H. Kauffman",
@@ -36,7 +60,7 @@
         "revision": "b115cb89e682ea34a6bcc62afe4f0a8cea38ec09",
         "sha256": "7a9cd3c6dab0b3391397fbb521767be4d4c2aa9543e79ba1fb23ce94ade3e137"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b6c780147fd7d7fca78a6d10d1a4b4948a4bcd3643b7fcb307f9a262c29053a6"
     }
   }
